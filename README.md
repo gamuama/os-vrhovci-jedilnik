@@ -2,7 +2,7 @@
 
 Python parser in samodejni updater tedenskega jedilnika OŠ Vrhovci.
 
-## v0.2.0
+
 
 Privzeti spletni način:
 
